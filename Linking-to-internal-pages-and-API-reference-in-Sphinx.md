@@ -38,7 +38,7 @@ Links to API reference
 ==========================
 For all module-level references, use the `:doc:` directive:
 
-Link to top level API documentation:
+Link to top level API documentation
 ------------------------------------
 
 ```rst
@@ -46,7 +46,7 @@ Link to top level API documentation:
 ```
 will be rendered as [API Reference](https://py.api.tudat.space/en/latest/index.html).
 
-Link to module:
+Link to module
 ------------------------------------
 
 ```rst
@@ -55,7 +55,7 @@ Link to module:
 
 will be rendered as [astro](https://py.api.tudat.space/en/latest/astro.html).
 
-Link to submodule:
+Link to submodule
 ------------------------------------
 
 ```rst
@@ -64,7 +64,7 @@ Link to submodule:
 
 will be rendered as [element_conversion](https://py.api.tudat.space/en/latest/element_conversion.html)
 
-Link to class:
+Link to class
 ------------------------------------
 
 ```rst
@@ -84,7 +84,7 @@ Links can be shortened to last part of the link by using the ``~`` symbol:
 
 will be rendered as [`TranslationalStatePropagatorSettings`](https://py.api.tudat.space/en/latest/propagator.html#tudatpy.numerical_simulation.propagation_setup.propagator.TranslationalStatePropagatorSettings).
 
-Link to attribute:
+Link to attribute
 ------------------------------------
 
 ```rst
@@ -93,7 +93,7 @@ Link to attribute:
 
 will be rendered as [`acceleration_settings`](https://py.api.tudat.space/en/latest/propagator.html#tudatpy.numerical_simulation.propagation_setup.propagator.TranslationalStatePropagatorSettings.acceleration_settings).
 
-Link to property:
+Link to property
 ------------------------------------
 
 ```rst
@@ -102,7 +102,7 @@ Link to property:
 
 will be rendered as [`propagator_settings_per_type`](https://py.api.tudat.space/en/latest/propagator.html#tudatpy.numerical_simulation.propagation_setup.propagator.MultiTypePropagatorSettings.propagator_settings_per_type).
 
-Link to method:
+Link to method
 ------------------------------------
 
 ```rst
@@ -111,7 +111,7 @@ Link to method:
 
 will be rendered as [`get_propagated_state_size()`](https://py.api.tudat.space/en/latest/propagator.html#tudatpy.numerical_simulation.propagation_setup.propagator.TranslationalStatePropagatorSettings.get_propagated_state_size)
 
-Link to function:
+Link to function
 ------------------------------------
 
 ```rst
@@ -120,7 +120,7 @@ Link to function:
 
 will be rendered as [`translational()`](https://py.api.tudat.space/en/latest/propagator.html#tudatpy.numerical_simulation.propagation_setup.propagator.translational)
 
-Link to enumeration:
+Link to enumeration
 ------------------------------------
 
 ```rst
