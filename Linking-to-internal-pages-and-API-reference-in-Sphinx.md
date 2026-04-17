@@ -59,10 +59,10 @@ Link to submodule
 ------------------------------------
 
 ```rst
-:doc:`element_conversion`
+:doc:`astro/element_conversion`
 ```
 
-will be rendered as [element_conversion](https://py.api.tudat.space/en/latest/element_conversion.html)
+will be rendered as [element_conversion](https://py.api.tudat.space/en/latest/astro/element_conversion.html)
 
 Link to class
 ------------------------------------
